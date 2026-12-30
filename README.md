@@ -1,3 +1,3 @@
-# test-repo1
+# test-repo
 
-Sandbox repository for GitHub workflow and PR verification.
+something inside this local repo to synch to the remote
